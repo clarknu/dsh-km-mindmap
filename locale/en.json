@@ -1,0 +1,8 @@
+{
+  "meta": {
+    "title": "Mind map preview",
+    "description": "View, edit and save .km (KityMinder) mind maps in the right-sidebar document preview: themes and templates, structure, priority, progress, notes, links, images, text styles and resource tags — with in-place editing, undo/redo and conflict-safe saving.",
+    "detail": "docs/DETAIL.md"
+  },
+  "title": "Mind map"
+}

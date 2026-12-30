@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Mind map">
+  <!-- Self-drawn line art: one root node with two branches. Kept to 2px strokes on a
+       36-unit grid so it stays readable at 16px in plugin rows and settings. -->
+  <g fill="none" stroke="#2f7fd0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="3" y="14" width="12" height="8" rx="2.5"/>
+    <rect x="23" y="4" width="10" height="7" rx="2.5"/>
+    <rect x="23" y="25" width="10" height="7" rx="2.5"/>
+    <path d="M15 18h4v-7.5h4"/>
+    <path d="M15 18h4v10.5h4"/>
+  </g>
+</svg>

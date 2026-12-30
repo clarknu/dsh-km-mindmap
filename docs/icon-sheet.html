@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>KM 脑图 · 图标对照表</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin: 0; padding: 24px; font: 13px/1.6 -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; }
+  h1 { font-size: 18px; margin: 0 0 4px; }
+  p.lede { margin: 0 0 18px; opacity: .72; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { text-align: left; padding: 6px 10px; border-bottom: 1px solid; border-color: color-mix(in srgb, currentColor 14%, transparent); vertical-align: middle; }
+  th { font-size: 12px; opacity: .7; font-weight: 600; }
+  td.art { white-space: nowrap; color: inherit; }
+  td.art .big { display: inline-block; vertical-align: middle; margin-right: 10px; }
+  td.art .small { display: inline-block; vertical-align: middle; opacity: .85; }
+  code { font: 12px/1.4 ui-monospace, Consolas, monospace; }
+  kbd { font: 11px/1.4 ui-monospace, Consolas, monospace; padding: 1px 5px; border-radius: 4px;
+        border: 1px solid color-mix(in srgb, currentColor 26%, transparent); }
+  section { margin-top: 26px; }
+  h2 { font-size: 14px; margin: 0 0 8px; }
+</style>
+</head>
+<body>
+<h1>KM 脑图 · 图标对照表（51 个图标）</h1>
+<p class="lede">由 <code>node lib/km/build.mjs</code> 从 <code>lib/km/icons.js</code> 生成，请勿手改。
+左列是 32px 放大图，右列是 16px 实际尺寸（侧栏里看到的就是这个大小）。</p>
+<section>
+  <h2>工具条与页签图标</h2>
+  <table>
+    <thead><tr><th>图形（32px / 16px）</th><th>键名</th><th>含义</th><th>所属</th><th>键位</th><th>绑定控件</th></tr></thead>
+    <tbody>
+    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M6.2 3.6 2.8 7l3.4 3.4"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M2.8 7h6.4a3.3 3.3 0 0 1 0 6.6H6.6"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M6.2 3.6 2.8 7l3.4 3.4"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M2.8 7h6.4a3.3 3.3 0 0 1 0 6.6H6.6"/></svg></span></td>
+      <td class="name"><code>undo</code></td>
+      <td class="zh">撤销</td>
+      <td class="pane">思路</td>
+      <td class="keys"><kbd>Ctrl+Z</kbd></td>
+      <td class="use"><code>undo</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M9.8 3.6 13.2 7l-3.4 3.4"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M13.2 7H6.8a3.3 3.3 0 0 0 0 6.6h2.6"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M9.8 3.6 13.2 7l-3.4 3.4"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M13.2 7H6.8a3.3 3.3 0 0 0 0 6.6h2.6"/></svg></span></td>
+      <td class="name"><code>redo</code></td>
+      <td class="zh">重做</td>
+      <td class="pane">思路</td>
+      <td class="keys"><kbd>Ctrl+Y</kbd></td>
+      <td class="use"><code>redo</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="2.2" y="2.2" width="5.2" height="5.2"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M4.8 7.6V9H9" stroke-dasharray="1.5 1.5"/><rect fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="9" y="9" width="4.8" height="4.8"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="2.2" y="2.2" width="5.2" height="5.2"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M4.8 7.6V9H9" stroke-dasharray="1.5 1.5"/><rect fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="9" y="9" width="4.8" height="4.8"/></svg></span></td>
+      <td class="name"><code>append-child</code></td>
+      <td class="zh">插入下级主题</td>
+      <td class="pane">思路</td>
+      <td class="keys"><kbd>Tab</kbd></td>
+      <td class="use"><code>add-child</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="5.2" y="1.6" width="5.6" height="4.4" stroke-dasharray="1.6 1.6"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M8 6.2v3.2"/><rect fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="5.2" y="9.4" width="5.6" height="4.6"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="5.2" y="1.6" width="5.6" height="4.4" stroke-dasharray="1.6 1.6"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M8 6.2v3.2"/><rect fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="5.2" y="9.4" width="5.6" height="4.6"/></svg></span></td>
+      <td class="name"><code>append-parent</code></td>
+      <td class="zh">插入上级主题</td>
+      <td class="pane">思路</td>
+      <td class="keys"><kbd>Shift+Tab</kbd></td>
+      <td class="use"><code>add-parent</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="5.4" y="1.6" width="5.2" height="4.2"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M8 5.8V8.6M2.6 8.6h10.8" stroke-dasharray="1.6 1.6"/><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="1.4" y="9.4" width="3.9" height="4.4" stroke-dasharray="1.6 1.6"/><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="6.05" y="9.4" width="3.9" height="4.4" stroke-dasharray="1.6 1.6"/><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="10.7" y="9.4" width="3.9" height="4.4" stroke-dasharray="1.6 1.6"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="5.4" y="1.6" width="5.2" height="4.2"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M8 5.8V8.6M2.6 8.6h10.8" stroke-dasharray="1.6 1.6"/><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="1.4" y="9.4" width="3.9" height="4.4" stroke-dasharray="1.6 1.6"/><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="6.05" y="9.4" width="3.9" height="4.4" stroke-dasharray="1.6 1.6"/><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="10.7" y="9.4" width="3.9" height="4.4" stroke-dasharray="1.6 1.6"/></svg></span></td>
+      <td class="name"><code>append-sibling</code></td>
+      <td class="zh">插入同级主题</td>
+      <td class="pane">思路</td>
+      <td class="keys"><kbd>Enter</kbd></td>
+      <td class="use"><code>add-sibling</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M8 2.4 12.4 8.2H9.4v5.4H6.6V8.2H3.6z"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M8 2.4 12.4 8.2H9.4v5.4H6.6V8.2H3.6z"/></svg></span></td>
+      <td class="name"><code>arrange-up</code></td>
+      <td class="zh">上移</td>
+      <td class="pane">思路</td>
+      <td class="keys"><kbd>Alt+↑</kbd></td>
+      <td class="use"><code>arrange-up</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M8 13.6 3.6 7.8h3V2.4h2.8v5.4h3z"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M8 13.6 3.6 7.8h3V2.4h2.8v5.4h3z"/></svg></span></td>
+      <td class="name"><code>arrange-down</code></td>
+      <td class="zh">下移</td>
+      <td class="pane">思路</td>
+      <td class="keys"><kbd>Alt+↓</kbd></td>
+      <td class="use"><code>arrange-down</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="1.8" y="4.2" width="8.6" height="9.4" rx="1"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M11.4 2.2 13 3.8 7.6 9.2 5.2 9.9 5.9 7.5z"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="1.8" y="4.2" width="8.6" height="9.4" rx="1"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M11.4 2.2 13 3.8 7.6 9.2 5.2 9.9 5.9 7.5z"/></svg></span></td>
+      <td class="name"><code>edit</code></td>
+      <td class="zh">编辑文字</td>
+      <td class="pane">思路</td>
+      <td class="keys"><kbd>F2</kbd></td>
+      <td class="use"><code>text</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M2.6 4.4h10.8"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M6.2 4.4V2.9h3.6v1.5"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M4.2 4.6 4.9 13.2h6.2l.7-8.6"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M6.7 6.8v4.2M9.3 6.8v4.2"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M2.6 4.4h10.8"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M6.2 4.4V2.9h3.6v1.5"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M4.2 4.6 4.9 13.2h6.2l.7-8.6"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M6.7 6.8v4.2M9.3 6.8v4.2"/></svg></span></td>
+      <td class="name"><code>remove</code></td>
+      <td class="zh">删除主题</td>
+      <td class="pane">思路</td>
+      <td class="keys"><kbd>Delete</kbd></td>
+      <td class="use"><code>remove</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M6.6 5.2H5.2a2.8 2.8 0 0 0 0 5.6h1.4"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M9.4 10.8h1.4a2.8 2.8 0 0 0 0-5.6H9.4"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M6.2 8h3.6"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M6.6 5.2H5.2a2.8 2.8 0 0 0 0 5.6h1.4"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M9.4 10.8h1.4a2.8 2.8 0 0 0 0-5.6H9.4"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M6.2 8h3.6"/></svg></span></td>
+      <td class="name"><code>hyperlink</code></td>
+      <td class="zh">链接</td>
+      <td class="pane">思路</td>
+      <td class="keys">—</td>
+      <td class="use"><code>link</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="1.8" y="3" width="12.4" height="10" rx="1"/><circle fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="5.6" cy="6.2" r="1.15"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M2.6 12.2 6.2 8l2.4 2.6 1.9-2 3.1 3.6"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="1.8" y="3" width="12.4" height="10" rx="1"/><circle fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="5.6" cy="6.2" r="1.15"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M2.6 12.2 6.2 8l2.4 2.6 1.9-2 3.1 3.6"/></svg></span></td>
+      <td class="name"><code>image</code></td>
+      <td class="zh">图片</td>
+      <td class="pane">思路</td>
+      <td class="keys">—</td>
+      <td class="use"><code>image, export-png</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M4 1.9h5.6L12 4.3v9.8H4z"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M9.4 1.9v2.5H12"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M6 8.2h4M6 10.6h4"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M4 1.9h5.6L12 4.3v9.8H4z"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M9.4 1.9v2.5H12"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M6 8.2h4M6 10.6h4"/></svg></span></td>
+      <td class="name"><code>note</code></td>
+      <td class="zh">备注</td>
+      <td class="pane">思路</td>
+      <td class="keys">—</td>
+      <td class="use"><code>note</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="3" y="3" width="10" height="10" rx="2.2"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M7.2 6.5 8.8 5.5v5"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="3" y="3" width="10" height="10" rx="2.2"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M7.2 6.5 8.8 5.5v5"/></svg></span></td>
+      <td class="name"><code>priority</code></td>
+      <td class="zh">优先级</td>
+      <td class="pane">思路</td>
+      <td class="keys">—</td>
+      <td class="use"><code>priority</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="8" cy="8" r="5.4"/><path fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M8 8V2.6A5.4 5.4 0 0 1 13.4 8z"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="8" cy="8" r="5.4"/><path fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M8 8V2.6A5.4 5.4 0 0 1 13.4 8z"/></svg></span></td>
+      <td class="name"><code>progress</code></td>
+      <td class="zh">进度</td>
+      <td class="pane">思路</td>
+      <td class="keys">—</td>
+      <td class="use"><code>progress</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M7.6 2.2 13.8 8.4 8.4 13.8 2.2 7.6V2.2z"/><circle fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="4.9" cy="4.9" r="1.1"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M7.6 2.2 13.8 8.4 8.4 13.8 2.2 7.6V2.2z"/><circle fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="4.9" cy="4.9" r="1.1"/></svg></span></td>
+      <td class="name"><code>resource</code></td>
+      <td class="zh">资源</td>
+      <td class="pane">思路</td>
+      <td class="keys">—</td>
+      <td class="use"><code>resource</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M8 1.9v12.2"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M8 4.6H4.4M8 8H4.4M8 11.4H4.4M8 4.6h3.6M8 11.4h3.6"/><rect fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="1.4" y="3.9" width="2.9" height="1.5"/><rect fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="11.7" y="3.9" width="2.9" height="1.5"/><rect fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="1.4" y="10.7" width="2.9" height="1.5"/><rect fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="11.7" y="10.7" width="2.9" height="1.5"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M8 1.9v12.2"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M8 4.6H4.4M8 8H4.4M8 11.4H4.4M8 4.6h3.6M8 11.4h3.6"/><rect fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="1.4" y="3.9" width="2.9" height="1.5"/><rect fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="11.7" y="3.9" width="2.9" height="1.5"/><rect fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="1.4" y="10.7" width="2.9" height="1.5"/><rect fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="11.7" y="10.7" width="2.9" height="1.5"/></svg></span></td>
+      <td class="name"><code>template</code></td>
+      <td class="zh">模板骨架</td>
+      <td class="pane">外观</td>
+      <td class="keys">—</td>
+      <td class="use"><code>template</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="1.8" y="4.6" width="12.4" height="6.8" rx="3.4"/><circle fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="4.9" cy="8" r="1.2"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M8.2 8h5.2"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="1.8" y="4.6" width="12.4" height="6.8" rx="3.4"/><circle fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="4.9" cy="8" r="1.2"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M8.2 8h5.2"/></svg></span></td>
+      <td class="name"><code>theme</code></td>
+      <td class="zh">皮肤配色</td>
+      <td class="pane">外观</td>
+      <td class="keys">—</td>
+      <td class="use"><code>theme</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="1.6" y="5.6" width="6.8" height="6" rx="1"/><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="7" y="2" width="7" height="6" rx="1" stroke-dasharray="1.6 1.6"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M11.4 9.6 13.4 11.6 11.4 13.6"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="1.6" y="5.6" width="6.8" height="6" rx="1"/><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="7" y="2" width="7" height="6" rx="1" stroke-dasharray="1.6 1.6"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M11.4 9.6 13.4 11.6 11.4 13.6"/></svg></span></td>
+      <td class="name"><code>resetlayout</code></td>
+      <td class="zh">整理布局</td>
+      <td class="pane">外观</td>
+      <td class="keys">—</td>
+      <td class="use"><code>reset-layout</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M10.8 2.4 7.8 5.4"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M8.6 4.4 11.2 7 8 10.2 5.4 7.6z"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M2.4 13.2h11.2"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M10.8 2.4 7.8 5.4"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M8.6 4.4 11.2 7 8 10.2 5.4 7.6z"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M2.4 13.2h11.2"/></svg></span></td>
+      <td class="name"><code>clearstyle</code></td>
+      <td class="zh">清除样式</td>
+      <td class="pane">外观</td>
+      <td class="keys">—</td>
+      <td class="use"><code>clear-style</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M8 1.9a6.1 6.1 0 0 0 0 12.2c1.1 0 1.5-.8 1.5-1.5 0-.9-.7-1.3-.7-2 0-.8.6-1.3 1.4-1.3h1.2a2.7 2.7 0 0 0 2.7-2.7C14.1 3.9 11.4 1.9 8 1.9z"/><circle fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="5.2" cy="6" r="1"/><circle fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="8.6" cy="4.9" r="1"/><circle fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="4.6" cy="9.4" r="1"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M8 1.9a6.1 6.1 0 0 0 0 12.2c1.1 0 1.5-.8 1.5-1.5 0-.9-.7-1.3-.7-2 0-.8.6-1.3 1.4-1.3h1.2a2.7 2.7 0 0 0 2.7-2.7C14.1 3.9 11.4 1.9 8 1.9z"/><circle fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="5.2" cy="6" r="1"/><circle fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="8.6" cy="4.9" r="1"/><circle fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="4.6" cy="9.4" r="1"/></svg></span></td>
+      <td class="name"><code>copystyle</code></td>
+      <td class="zh">复制样式</td>
+      <td class="pane">外观</td>
+      <td class="keys">—</td>
+      <td class="use"><code>copy-style</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="1.8" y="2.6" width="7.2" height="3.4" rx="0.8"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M9 4.3h4.4v3.6H8.4"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M10.6 7.9v3.2"/><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="9.8" y="11.1" width="1.7" height="2.7" rx="0.4"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="1.8" y="2.6" width="7.2" height="3.4" rx="0.8"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M9 4.3h4.4v3.6H8.4"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M10.6 7.9v3.2"/><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="9.8" y="11.1" width="1.7" height="2.7" rx="0.4"/></svg></span></td>
+      <td class="name"><code>pastestyle</code></td>
+      <td class="zh">粘贴样式</td>
+      <td class="pane">外观</td>
+      <td class="keys">—</td>
+      <td class="use"><code>paste-style</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><text fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="7.4" y="10.4" text-anchor="middle" font-size="9.5" font-weight="700">A</text><text fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="12.2" y="13.4" text-anchor="middle" font-size="6.5" font-weight="700">a</text></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><text fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="7.4" y="10.4" text-anchor="middle" font-size="9.5" font-weight="700">A</text><text fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="12.2" y="13.4" text-anchor="middle" font-size="6.5" font-weight="700">a</text></svg></span></td>
+      <td class="name"><code>fontfamily</code></td>
+      <td class="zh">字体</td>
+      <td class="pane">外观</td>
+      <td class="keys">—</td>
+      <td class="use"><code>font-family</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><text fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="6.2" y="12.4" text-anchor="middle" font-size="11" font-weight="700">A</text><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M11.4 3.2v9.4M9.4 5.2 11.4 3.2l2 2"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><text fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="6.2" y="12.4" text-anchor="middle" font-size="11" font-weight="700">A</text><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M11.4 3.2v9.4M9.4 5.2 11.4 3.2l2 2"/></svg></span></td>
+      <td class="name"><code>fontsize</code></td>
+      <td class="zh">字号</td>
+      <td class="pane">外观</td>
+      <td class="keys">—</td>
+      <td class="use"><code>font-size</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><text fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="8" y="12.4" text-anchor="middle" font-size="11.5" font-weight="700">B</text></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><text fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="8" y="12.4" text-anchor="middle" font-size="11.5" font-weight="700">B</text></svg></span></td>
+      <td class="name"><code>bold</code></td>
+      <td class="zh">加粗</td>
+      <td class="pane">外观</td>
+      <td class="keys"><kbd>Ctrl+B</kbd></td>
+      <td class="use"><code>bold</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><text fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="8" y="12.4" text-anchor="middle" font-size="11.5" font-weight="700" font-style="italic">I</text></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><text fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="8" y="12.4" text-anchor="middle" font-size="11.5" font-weight="700" font-style="italic">I</text></svg></span></td>
+      <td class="name"><code>italic</code></td>
+      <td class="zh">斜体</td>
+      <td class="pane">外观</td>
+      <td class="keys"><kbd>Ctrl+I</kbd></td>
+      <td class="use"><code>italic</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><text fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="8" y="10.2" text-anchor="middle" font-size="10.5" font-weight="700">A</text><rect fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="3" y="12" width="10" height="1.8"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><text fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="8" y="10.2" text-anchor="middle" font-size="10.5" font-weight="700">A</text><rect fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="3" y="12" width="10" height="1.8"/></svg></span></td>
+      <td class="name"><code>forecolor</code></td>
+      <td class="zh">字体颜色</td>
+      <td class="pane">外观</td>
+      <td class="keys">—</td>
+      <td class="use"><code>fore-color</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="2.2" y="3" width="11.6" height="10" rx="1.4"/><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="4.6" y="5.4" width="6.8" height="5.2" rx="1"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="2.2" y="3" width="11.6" height="10" rx="1.4"/><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="4.6" y="5.4" width="6.8" height="5.2" rx="1"/></svg></span></td>
+      <td class="name"><code>background</code></td>
+      <td class="zh">背景色</td>
+      <td class="pane">外观</td>
+      <td class="keys">—</td>
+      <td class="use"><code>back-color</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="1.8" y="2.4" width="12.4" height="2.8" rx="1"/><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="3.4" y="6.6" width="9.2" height="2.6" rx="1"/><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="5" y="10.6" width="5.6" height="2.6" rx="1"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="1.8" y="2.4" width="12.4" height="2.8" rx="1"/><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="3.4" y="6.6" width="9.2" height="2.6" rx="1"/><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="5" y="10.6" width="5.6" height="2.6" rx="1"/></svg></span></td>
+      <td class="name"><code>expand-level</code></td>
+      <td class="zh">展开</td>
+      <td class="pane">视图</td>
+      <td class="keys"><kbd>Alt+`</kbd></td>
+      <td class="use"><code>toggle-expand</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M3.4 3.4 8 8l4.6-4.6"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M3.4 8.6 8 13.2l4.6-4.6"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M3.4 3.4 8 8l4.6-4.6"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M3.4 8.6 8 13.2l4.6-4.6"/></svg></span></td>
+      <td class="name"><code>expand-all</code></td>
+      <td class="zh">展开全部</td>
+      <td class="pane">视图</td>
+      <td class="keys"><kbd>Alt+`</kbd></td>
+      <td class="use"><code>expand-all</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M3.4 12.6 8 8l4.6 4.6"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M3.4 7.4 8 2.8l4.6 4.6"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M3.4 12.6 8 8l4.6 4.6"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M3.4 7.4 8 2.8l4.6 4.6"/></svg></span></td>
+      <td class="name"><code>collapse-all</code></td>
+      <td class="zh">全部折叠</td>
+      <td class="pane">视图</td>
+      <td class="keys">—</td>
+      <td class="use"><code>collapse-all</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="1.6" y="2.4" width="9" height="2.8" rx="1"/><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="1.6" y="7" width="9" height="2.8" rx="1"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M11.2 13.4 13.2 11.4 15.2 13.4"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="1.6" y="2.4" width="9" height="2.8" rx="1"/><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="1.6" y="7" width="9" height="2.8" rx="1"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M11.2 13.4 13.2 11.4 15.2 13.4"/></svg></span></td>
+      <td class="name"><code>collapse-level</code></td>
+      <td class="zh">折叠</td>
+      <td class="pane">视图</td>
+      <td class="keys"><kbd>Alt+`</kbd></td>
+      <td class="use"><code>toggle-expand</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="1.8" y="1.8" width="12.4" height="9.6" rx="1" stroke-dasharray="2 2"/><path fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M7.4 7 12.6 9.2 10.2 10 9.2 12.4z"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="1.8" y="1.8" width="12.4" height="9.6" rx="1" stroke-dasharray="2 2"/><path fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M7.4 7 12.6 9.2 10.2 10 9.2 12.4z"/></svg></span></td>
+      <td class="name"><code>select-all</code></td>
+      <td class="zh">全选</td>
+      <td class="pane">视图</td>
+      <td class="keys"><kbd>Ctrl+A</kbd></td>
+      <td class="use"><code>select-all, select-invert, select-siblings, select-level, select-path, select-tree</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="6.8" cy="6.8" r="4.4"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M10.2 10.2 13.6 13.6"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="6.8" cy="6.8" r="4.4"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M10.2 10.2 13.6 13.6"/></svg></span></td>
+      <td class="name"><code>search</code></td>
+      <td class="zh">搜索</td>
+      <td class="pane">视图</td>
+      <td class="keys">—</td>
+      <td class="use"><code>search</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="8" cy="8" r="5.8"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M8 5.4v5.2M5.4 8h5.2"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="8" cy="8" r="5.8"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M8 5.4v5.2M5.4 8h5.2"/></svg></span></td>
+      <td class="name"><code>zoom-in</code></td>
+      <td class="zh">放大</td>
+      <td class="pane">视图</td>
+      <td class="keys"><kbd>Ctrl+=</kbd></td>
+      <td class="use"><code>zoom-in</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="8" cy="8" r="5.8"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M5.4 8h5.2"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="8" cy="8" r="5.8"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M5.4 8h5.2"/></svg></span></td>
+      <td class="name"><code>zoom-out</code></td>
+      <td class="zh">缩小</td>
+      <td class="pane">视图</td>
+      <td class="keys"><kbd>Ctrl+-</kbd></td>
+      <td class="use"><code>zoom-out</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M8 2.2v11.6M2.2 8h11.6"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M6.5 3.7 8 2.2l1.5 1.5M6.5 12.3 8 13.8l1.5-1.5M3.7 6.5 2.2 8l1.5 1.5M12.3 6.5 13.8 8l-1.5 1.5"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M8 2.2v11.6M2.2 8h11.6"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M6.5 3.7 8 2.2l1.5 1.5M6.5 12.3 8 13.8l1.5-1.5M3.7 6.5 2.2 8l1.5 1.5M12.3 6.5 13.8 8l-1.5 1.5"/></svg></span></td>
+      <td class="name"><code>hand</code></td>
+      <td class="zh">允许拖拽</td>
+      <td class="pane">视图</td>
+      <td class="keys"><kbd>Alt+drag</kbd></td>
+      <td class="use"><code>hand</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="8" cy="8" r="2.6"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M2 5.6V2h3.6M14 5.6V2h-3.6M2 10.4V14h3.6M14 10.4V14h-3.6"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="8" cy="8" r="2.6"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M2 5.6V2h3.6M14 5.6V2h-3.6M2 10.4V14h3.6M14 10.4V14h-3.6"/></svg></span></td>
+      <td class="name"><code>camera</code></td>
+      <td class="zh">定位根节点</td>
+      <td class="pane">视图</td>
+      <td class="keys"><kbd>Ctrl+Enter</kbd></td>
+      <td class="use"><code>camera</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="1.6" y="3" width="12.8" height="10" rx="1.6"/><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="4.2" y="5.4" width="5.2" height="4" rx="0.8" stroke-dasharray="1.6 1.4"/><circle fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="11.8" cy="6.2" r="0.9"/><circle fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="11.4" cy="9.8" r="0.9"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M7 9.8h4.4"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="1.6" y="3" width="12.8" height="10" rx="1.6"/><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="4.2" y="5.4" width="5.2" height="4" rx="0.8" stroke-dasharray="1.6 1.4"/><circle fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="11.8" cy="6.2" r="0.9"/><circle fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="11.4" cy="9.8" r="0.9"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M7 9.8h4.4"/></svg></span></td>
+      <td class="name"><code>navigator</code></td>
+      <td class="zh">导航器（鹰眼）</td>
+      <td class="pane">视图</td>
+      <td class="keys">—</td>
+      <td class="use"><code>preview</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M2.6 3.8a1.2 1.2 0 0 1 1.2-1.2h7.4l2.2 2.2v7.4a1.2 1.2 0 0 1-1.2 1.2H3.8a1.2 1.2 0 0 1-1.2-1.2z"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M5.4 2.6h4.2v3.2H5.4z"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M4.8 13.4v-3.8h6.4v3.8"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M2.6 3.8a1.2 1.2 0 0 1 1.2-1.2h7.4l2.2 2.2v7.4a1.2 1.2 0 0 1-1.2 1.2H3.8a1.2 1.2 0 0 1-1.2-1.2z"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M5.4 2.6h4.2v3.2H5.4z"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M4.8 13.4v-3.8h6.4v3.8"/></svg></span></td>
+      <td class="name"><code>save</code></td>
+      <td class="zh">保存</td>
+      <td class="pane">工具条页签</td>
+      <td class="keys"><kbd>Ctrl+S</kbd></td>
+      <td class="use"><code>save</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M13.2 8a5.2 5.2 0 1 1-1.7-3.8"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M13.4 2.6v3.2h-3.2"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M13.2 8a5.2 5.2 0 1 1-1.7-3.8"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M13.4 2.6v3.2h-3.2"/></svg></span></td>
+      <td class="name"><code>reload</code></td>
+      <td class="zh">重新载入</td>
+      <td class="pane">思路</td>
+      <td class="keys">—</td>
+      <td class="use"><code>reload</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M2.6 9.8v2.4a1.2 1.2 0 0 0 1.2 1.2h8.4a1.2 1.2 0 0 0 1.2-1.2V9.8"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M8 1.9v6.4"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M5.4 5.9 8 8.5l2.6-2.6"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M2.6 9.8v2.4a1.2 1.2 0 0 0 1.2 1.2h8.4a1.2 1.2 0 0 0 1.2-1.2V9.8"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M8 1.9v6.4"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M5.4 5.9 8 8.5l2.6-2.6"/></svg></span></td>
+      <td class="name"><code>download</code></td>
+      <td class="zh">导出文件</td>
+      <td class="pane">思路</td>
+      <td class="keys"><kbd>Ctrl+Shift+S</kbd></td>
+      <td class="use"><code>export-km</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M2.6 9.8v2.4a1.2 1.2 0 0 0 1.2 1.2h8.4a1.2 1.2 0 0 0 1.2-1.2V9.8"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M8 8.8V2.4"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M5.4 5 8 2.4 10.6 5"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M2.6 9.8v2.4a1.2 1.2 0 0 0 1.2 1.2h8.4a1.2 1.2 0 0 0 1.2-1.2V9.8"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M8 8.8V2.4"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M5.4 5 8 2.4 10.6 5"/></svg></span></td>
+      <td class="name"><code>upload</code></td>
+      <td class="zh">导入文件</td>
+      <td class="pane">思路</td>
+      <td class="keys"><kbd>Ctrl+O</kbd></td>
+      <td class="use"><code>import-km</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="2.6" cy="3.6" r="0.9"/><circle fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="2.6" cy="8" r="0.9"/><circle fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="2.6" cy="12.4" r="0.9"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M5.4 3.6h8M5.4 8h8M5.4 12.4h8"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="2.6" cy="3.6" r="0.9"/><circle fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="2.6" cy="8" r="0.9"/><circle fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="2.6" cy="12.4" r="0.9"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M5.4 3.6h8M5.4 8h8M5.4 12.4h8"/></svg></span></td>
+      <td class="name"><code>outline</code></td>
+      <td class="zh">导出大纲</td>
+      <td class="pane">思路</td>
+      <td class="keys">—</td>
+      <td class="use"><code>export-outline</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="8" cy="8" r="6.1"/><text fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="8" y="11.6" text-anchor="middle" font-size="9" font-weight="700">?</text></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="8" cy="8" r="6.1"/><text fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="8" y="11.6" text-anchor="middle" font-size="9" font-weight="700">?</text></svg></span></td>
+      <td class="name"><code>help</code></td>
+      <td class="zh">快捷键帮助</td>
+      <td class="pane">工具条页签</td>
+      <td class="keys"><kbd>Ctrl+/</kbd></td>
+      <td class="use"><code>shortcuts</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="8" cy="8" r="2.2"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="8" cy="8" r="2.2"/></svg></span></td>
+      <td class="name"><code>dot</code></td>
+      <td class="zh">兜底图标（名称写错时）</td>
+      <td class="pane">工具条页签</td>
+      <td class="keys">—</td>
+      <td class="use"><code>（兜底，仅名称写错时出现）</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M3.4 10.2 8 5.4l4.6 4.8"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M3.4 10.2 8 5.4l4.6 4.8"/></svg></span></td>
+      <td class="name"><code>chevron-up</code></td>
+      <td class="zh">上一个</td>
+      <td class="pane">视图</td>
+      <td class="keys"><kbd>Shift+Enter</kbd></td>
+      <td class="use"><code>search-prev</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M3.4 5.8 8 10.6l4.6-4.8"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M3.4 5.8 8 10.6l4.6-4.8"/></svg></span></td>
+      <td class="name"><code>chevron-down</code></td>
+      <td class="zh">下一个</td>
+      <td class="pane">视图</td>
+      <td class="keys"><kbd>Enter</kbd></td>
+      <td class="use"><code>search-next</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M4 4l8 8M12 4l-8 8"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M4 4l8 8M12 4l-8 8"/></svg></span></td>
+      <td class="name"><code>close</code></td>
+      <td class="zh">关闭</td>
+      <td class="pane">视图</td>
+      <td class="keys"><kbd>Esc</kbd></td>
+      <td class="use"><code>search-close</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M8 1.9a4.3 4.3 0 0 1 2.6 7.7c-.5.4-.8.9-.8 1.5v.4H6.2v-.4c0-.6-.3-1.1-.8-1.5A4.3 4.3 0 0 1 8 1.9z"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M6.4 13.2h3.2M7.1 14.6h1.8"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M8 1.9a4.3 4.3 0 0 1 2.6 7.7c-.5.4-.8.9-.8 1.5v.4H6.2v-.4c0-.6-.3-1.1-.8-1.5A4.3 4.3 0 0 1 8 1.9z"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M6.4 13.2h3.2M7.1 14.6h1.8"/></svg></span></td>
+      <td class="name"><code>tab-idea</code></td>
+      <td class="zh">思路页签</td>
+      <td class="pane">工具条页签</td>
+      <td class="keys">—</td>
+      <td class="use"><code>tab:idea</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M8 1.9c2.6 3.1 4.2 5.2 4.2 7.3a4.2 4.2 0 0 1-8.4 0c0-2.1 1.6-4.2 4.2-7.3z"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M6.1 9.6a2 2 0 0 0 2 2"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M8 1.9c2.6 3.1 4.2 5.2 4.2 7.3a4.2 4.2 0 0 1-8.4 0c0-2.1 1.6-4.2 4.2-7.3z"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M6.1 9.6a2 2 0 0 0 2 2"/></svg></span></td>
+      <td class="name"><code>tab-appearance</code></td>
+      <td class="zh">外观页签</td>
+      <td class="pane">工具条页签</td>
+      <td class="keys">—</td>
+      <td class="use"><code>tab:appearence</code></td>
+    </tr>    <tr>
+      <td class="art"><span class="big"><svg viewBox="0 0 16 16" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M1.6 8S4.2 3.2 8 3.2 14.4 8 14.4 8 11.8 12.8 8 12.8 1.6 8 1.6 8z"/><circle fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="8" cy="8" r="2.1"/></svg></span><span class="small"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M1.6 8S4.2 3.2 8 3.2 14.4 8 14.4 8 11.8 12.8 8 12.8 1.6 8 1.6 8z"/><circle fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="8" cy="8" r="2.1"/></svg></span></td>
+      <td class="name"><code>tab-view</code></td>
+      <td class="zh">视图页签</td>
+      <td class="pane">工具条页签</td>
+      <td class="keys">—</td>
+      <td class="use"><code>tab:view</code></td>
+    </tr>
+    </tbody>
+  </table>
+</section>
+<section>
+  <h2>模板缩略图（外观 · 模板选择器）</h2>
+  <table>
+    <thead><tr><th>图形</th><th>键名</th><th>名称</th><th>所属</th><th>键位</th><th>绑定控件</th></tr></thead>
+    <tbody>
+    <tr>
+      <td class="art"><svg viewBox="0 0 50 40" width="66" height="52" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M11 20H23M23 8v24M23 8h12M23 20h12M23 32h12"/><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="3" y="16" width="8" height="8" rx="1.5"/><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="35" y="4.5" width="9" height="7" rx="1.5"/><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="35" y="16.5" width="9" height="7" rx="1.5"/><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="35" y="28.5" width="9" height="7" rx="1.5"/></svg></td>
+      <td class="name"><code>default</code></td>
+      <td class="zh">思维导图</td>
+      <td class="pane">外观 · 模板</td>
+      <td class="keys">—</td>
+      <td class="use"><code>template:default</code></td>
+    </tr>    <tr>
+      <td class="art"><svg viewBox="0 0 50 40" width="66" height="52" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M9 20h8M17 8v24M17 8h14M17 20h14M17 32h14"/><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="3" y="16" width="6" height="8" rx="1.2"/><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="31" y="4.5" width="12" height="7" rx="1.5"/><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="31" y="16.5" width="12" height="7" rx="1.5"/><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="31" y="28.5" width="12" height="7" rx="1.5"/></svg></td>
+      <td class="name"><code>right</code></td>
+      <td class="zh">逻辑结构图</td>
+      <td class="pane">外观 · 模板</td>
+      <td class="keys">—</td>
+      <td class="use"><code>template:right</code></td>
+    </tr>    <tr>
+      <td class="art"><svg viewBox="0 0 50 40" width="66" height="52" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M25 9v6M11 21h28M11 15v6M25 15v6M39 15v6M11 21v4M25 21v4M39 21v4"/><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="20" y="2" width="10" height="7" rx="1.5"/><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="4" y="25" width="14" height="7" rx="1.5"/><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="18" y="25" width="14" height="7" rx="1.5"/><rect fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="32" y="25" width="14" height="7" rx="1.5"/></svg></td>
+      <td class="name"><code>structure</code></td>
+      <td class="zh">组织结构图</td>
+      <td class="pane">外观 · 模板</td>
+      <td class="keys">—</td>
+      <td class="use"><code>template:structure</code></td>
+    </tr>    <tr>
+      <td class="art"><svg viewBox="0 0 50 40" width="66" height="52" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M3 6h10M3 14h16M3 22h10M3 30h16"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M17 9v13M13 18h4"/><circle fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="1.6" cy="6" r="0.9"/><circle fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="1.6" cy="14" r="0.9"/><circle fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="1.6" cy="22" r="0.9"/><circle fill="currentColor" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="1.6" cy="30" r="0.9"/></svg></td>
+      <td class="name"><code>filetree</code></td>
+      <td class="zh">目录组织图</td>
+      <td class="pane">外观 · 模板</td>
+      <td class="keys">—</td>
+      <td class="use"><code>template:filetree</code></td>
+    </tr>    <tr>
+      <td class="art"><svg viewBox="0 0 50 40" width="66" height="52" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M8 20h34M8 20l-4-5v10z"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M16 20 24 8M16 20l8 12M26 20l8-12M26 20l8 12M36 20l6-6M36 20l6 6"/></svg></td>
+      <td class="name"><code>fish-bone</code></td>
+      <td class="zh">鱼骨头图</td>
+      <td class="pane">外观 · 模板</td>
+      <td class="keys">—</td>
+      <td class="use"><code>template:fish-bone</code></td>
+    </tr>    <tr>
+      <td class="art"><svg viewBox="0 0 50 40" width="66" height="52" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="25" cy="20" r="6"/><circle fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="25" cy="20" r="14" stroke-dasharray="2 2.5"/><circle fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="25" cy="6" r="3"/><circle fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="38" cy="27" r="3"/><circle fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="12" cy="27" r="3"/><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M25 12v2M31 24l1.8 1M19 24l-1.8 1"/></svg></td>
+      <td class="name"><code>tianpan</code></td>
+      <td class="zh">天盘图</td>
+      <td class="pane">外观 · 模板</td>
+      <td class="keys">—</td>
+      <td class="use"><code>template:tianpan</code></td>
+    </tr>
+    </tbody>
+  </table>
+</section>
+</body>
+</html>

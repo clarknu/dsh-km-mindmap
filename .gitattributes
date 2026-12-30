@@ -1,0 +1,6 @@
+# 上游产物按字节保存：build.mjs 用 sha256 钉死 vendor 字节，
+# 任何行尾转换都会让构件校验失败。
+vendor/** -text
+# 生成物同理，避免 diff 噪音
+lib/client.js -text
+lib/km/engine.js -text

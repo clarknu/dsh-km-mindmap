@@ -1,0 +1,62 @@
+{
+  "name": "dsh-km-mindmap",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "View, edit and save KityMinder (.km) mind maps in the DeepSeek Harness right-sidebar document preview.",
+  "license": "MIT",
+  "author": "Clark Nu",
+  "homepage": "https://github.com/clarknu/dsh-km-mindmap#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/clarknu/dsh-km-mindmap.git"
+  },
+  "bugs": {
+    "url": "https://github.com/clarknu/dsh-km-mindmap/issues"
+  },
+  "keywords": [
+    "deepseek",
+    "harness",
+    "dsh",
+    "dsh-plugin",
+    "mindmap",
+    "mind-map",
+    "km",
+    "kityminder"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./lib/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "lib",
+    "vendor",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "THIRD-PARTY.md",
+    "README.md",
+    "README.zh.md",
+    "screenshots.json"
+  ],
+  "scripts": {
+    "build": "node lib/km/build.mjs",
+    "prepack": "node lib/km/build.mjs"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.4 || ^0.4.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": false,
+      "inject": ["@deepseek-ai/dsh-client-ui-sidebar-documentpreview"]
+    }
+  }
+}
